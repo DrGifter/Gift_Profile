@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr.Gifter - Personal Profile</title>
+    <link rel="icon" type="image/png" href="./images/DrGifter.png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark-mode">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <!-- Sidebar -->
+            <div class="col-lg-3 tech-sidebar" id="sidebar">
+                <!-- Particles background -->
+                <div id="particles-js"></div>
+                
+                <!-- Circuit overlay -->
+                <div class="circuit-overlay"></div>
+                
+                <!-- Glow effect -->
+                <div class="glow-effect"></div>
+                
+                <!-- Sidebar content -->
+                <div class="sidebar-content">
+                    <!-- Profile section -->
+                    <div class="profile-section text-center">
+                        <div class="avatar-container">
+                            <div class="avatar-border"></div>
+                            <div class="avatar-ring"></div>
+                            <img src="images/DrGifter.png" alt="Avatar" class="avatar">
+                            <div class="avatar-glow"></div>
+                            <!-- <div class="scan-effect"></div> -->
+                        </div>
+                        <h2 class="name">Dr. Gifter</h2>
+                        <div class="typing-container">
+                            <p class="job-title typing-text">Just A Gift For You</p>
+                        </div>
+                        
+                        <!-- Status indicator -->
+                        <div class="status-indicator">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Sẵn sàng nhận dự án mới</span>
+                        </div>
+                        
+                        <!-- Action buttons -->
+                        <div class="action-buttons">
+                            <a href="#" class="tech-btn primary">
+                                <i class="fas fa-download"></i>
+                                <span>Tải CV</span>
+                            </a>
+                            <a href="#lien-he" class="tech-btn secondary">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Liên hệ</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact section -->
+                    <div class="contact-section">
+                        <div class="section-header">
+                            <div class="tech-line"></div>
+                            <h5>Thông tin liên hệ</h5>
+                            <div class="tech-line"></div>
+                        </div>
+                        <div class="contact-info">
+                            <div class="info-item" >
+                                <div class="icon-container">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Email</span>
+                                    <span class="info-value">abc@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="info-item" >
+                                <div class="icon-container">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Điện thoại</span>
+                                    <span class="info-value">053XXXXXXX</span>
+                                </div>
+                            </div>
+                            <div class="info-item" >
+                                <div class="icon-container">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Địa chỉ</span>
+                                    <span class="info-value">Nha Trang</span>
+                                </div>
+                            </div>
+                            <div class="info-item" >
+                                <div class="icon-container">
+                                    <i class="fas fa-birthday-cake"></i>
+                                </div>
+                                <div class="info-content">
+                                    <span class="info-label">Ngày sinh</span>
+                                    <span class="info-value">XX/XX/2XXX</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skills section -->
+                    <div class="skills-section">
+                        <div class="section-header">
+                            <div class="tech-line"></div>
+                            <h5>Kỹ năng chính</h5>
+                            <div class="tech-line"></div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-bar" data-skill="HTML5" data-value="95">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-fill html"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-skill="CSS3" data-value="90">
+                                <div class="skill-info">
+                                    <span class="skill-name">CSS3</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-fill css"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-skill="JavaScript" data-value="85">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-fill js"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-skill="Bootstrap" data-value="80">
+                                <div class="skill-info">
+                                    <span class="skill-name">Bootstrap</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-fill bootstrap"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech stats -->
+                    <div class="tech-stats">
+                        <div class="section-header">
+                            <div class="tech-line"></div>
+                            <h5>Tech Stats</h5>
+                            <div class="tech-line"></div>
+                        </div>
+                        <div class="stats-container">
+                            <div class="stat-item">
+                                <div class="stat-icon">
+                                    <i class="fas fa-code-branch"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value" id="projectCount">0</div>
+                                    <div class="stat-label">Dự án</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value" id="experienceYears">0</div>
+                                    <div class="stat-label">Năm kinh nghiệm</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <div class="stat-details">
+                                    <div class="stat-value" id="skillCount">0</div>
+                                    <div class="stat-label">Kỹ năng</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Code snippet decoration -->
+                    <div class="code-snippet">
+                        <div class="code-header">
+                            <i class="fas fa-code"></i>
+                            <span>developer.js</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Dr Gifter'</span>,
+  <span class="property">role</span>: <span class="string">'Frontend Developer'</span>,
+  <span class="property">skills</span>: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JavaScript'</span>],
+  <span class="property">code</span>: () => <span class="string">'Clean & Efficient'</span>
+};</pre>
+                        </div>
+                    </div>
+                    
+                    <!-- Social links -->
+                    <div class="social-links">
+                        <a href="#" class="social-icon" data-tooltip="Facebook">
+                            <div class="icon-pulse"></div>
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon" data-tooltip="YouTube">
+                            <div class="icon-pulse"></div>
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-icon" data-tooltip="LinkedIn">
+                            <div class="icon-pulse"></div>
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/DrGifter" class="social-icon" data-tooltip="GitHub">
+                            <div class="icon-pulse"></div>
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Sidebar footer -->
+                    <div class="sidebar-footer">
+                        <div class="tech-badge">
+                            <span>v1.0.2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="col-lg-9 main-content">
+                
+                <!-- Navbar -->
+                <nav class="navbar navbar-expand-lg tech-navbar sticky-top">
+                    <!-- Particles background cho navbar -->
+                    <div class="navbar-particles"></div>
+                    
+                    <!-- Circuit overlay cho navbar -->
+                    <div class="navbar-circuit-overlay"></div>
+                    
+                    <!-- Glow effect -->
+                    <div class="navbar-glow-effect"></div>
+                    
+                    <div class="container-fluid">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav me-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="#gioi-thieu">
+                                        <span class="nav-icon"><i class="fas fa-user-alt"></i></span>
+                                        <span class="nav-text">Giới thiệu</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#ky-nang">
+                                        <span class="nav-icon"><i class="fas fa-code"></i></span>
+                                        <span class="nav-text">Kỹ năng</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#kinh-nghiem">
+                                        <span class="nav-icon"><i class="fas fa-briefcase"></i></span>
+                                        <span class="nav-text">Kinh nghiệm</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#du-an">
+                                        <span class="nav-icon"><i class="fas fa-project-diagram"></i></span>
+                                        <span class="nav-text">Dự Án</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#lien-he">
+                                        <span class="nav-icon"><i class="fas fa-envelope"></i></span>
+                                        <span class="nav-text">Liên Hệ</span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="d-flex align-items-center">
+                                <div class="language-selector">
+                                    <select class="form-select form-select-sm tech-select">
+                                        <option value="vi">VI</option>
+                                        <option value="en">EN</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="nen">
+                    
+                </div>
+                
+                <!-- Content Sections -->
+                <div class="content-wrapper">
+                    <section id="gioi-thieu" class="content-section active" data-aos="fade-up">
+                        <h2 class="section-title">GIỚI THIỆU</h2>
+                        <div class="section-content">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="intro-text">
+                                        <div class="intro-greeting">
+                                            <span class="greeting-highlight">Xin chào!</span> Tôi là <span class="name-highlight">Dr Gifter</span>
+                                        </div>
+                                        <div class="intro-tagline">
+                                            <span class="typed-text">Frontend Developer</span> với đam mê sáng tạo giao diện người dùng
+                                        </div>
+                                        <div class="intro-description">
+                                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugiat, consequuntur, modi, id similique neque nulla tenetur necessitatibus obcaecati ab doloremque laborum tempora! Ad adipisci, dicta reiciendis ex nostrum saepe quae.
+                                        </div>
+                                        <div class="intro-quote">
+                                            <i class="fas fa-quote-left quote-icon"></i>
+                                            <blockquote>Tôi tin rằng giao diện tốt không chỉ đẹp mắt mà còn phải mang lại giá trị thực sự cho người dùng.</blockquote>
+                                        </div>
+                                        <div class="intro-buttons mt-4">
+                                            <a href="#" class="btn btn-primary me-3"><i class="fas fa-download me-2"></i>Tải CV</a>
+                                            <a href="#lien-he" class="btn btn-outline-primary"><i class="fas fa-paper-plane me-2"></i>Liên hệ</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="intro-visual">
+                                        <div class="about-image">
+                                            <img src="images/DrGifter.png" alt="Dr Gifter" class="img-fluid rounded main-image">
+                                            <div class="tech-badges">
+                                                <span class="tech-badgee"><i class="fab fa-html5"></i> HTML5</span>
+                                                <span class="tech-badgee"><i class="fab fa-css3-alt"></i> CSS3</span>
+                                                <span class="tech-badgee"><i class="fab fa-js"></i> JavaScript</span>
+                                                <span class="tech-badgee"><i class="fab fa-react"></i> React</span>
+                                                <span class="tech-badgee"><i class="fab fa-vuejs"></i> Vue.js</span>
+                                            </div>
+                                            <div class="stats-cards">
+                                                <div class="stat-card projects">
+                                                    <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+                                                    <div class="stat-number">25+</div>
+                                                    <div class="stat-label">Dự án</div>
+                                                </div>
+                                                <div class="stat-card clients">
+                                                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                                                    <div class="stat-number">15+</div>
+                                                    <div class="stat-label">Khách hàng</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="ky-nang" class="content-section" data-aos="fade-up">
+                        <h2 class="section-title">KỸ NĂNG</h2>
+                        <div class="section-content">
+                            <div class="skills-container">
+                                <div class="skill-card" data-skill="HTML5">
+                                    <div class="skill-icon">
+                                        <img src="images/HTML.png" alt="HTML5" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>HTML5</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="CSS3">
+                                    <div class="skill-icon">
+                                        <img src="images/CSS.png" alt="CSS3" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>CSS3</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="JavaScript">
+                                    <div class="skill-icon">
+                                        <img src="images/JavaScript.png" alt="JavaScript" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>JavaScript</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="React">
+                                    <div class="skill-icon">
+                                        <img src="images/react.png" alt="React" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>React</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Bootstrap">
+                                    <div class="skill-icon">
+                                        <img src="images/Bootstrap.png" alt="Bootstrap" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Bootstrap</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Sass">
+                                    <div class="skill-icon">
+                                        <img src="images/Sass.png" alt="Sass" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Sass</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Git">
+                                    <div class="skill-icon">
+                                        <img src="images/Git.png" alt="Git" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Git</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Node.js">
+                                    <div class="skill-icon">
+                                        <img src="images/Node.js.png" alt="Node.JS" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Node.js</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Java">
+                                    <div class="skill-icon">
+                                        <img src="images/java.png" alt="Java" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Java</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Spring Boot">
+                                    <div class="skill-icon">
+                                        <img src="images/10.png" alt="Spring Boot" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Spring Boot</h4>
+                                </div>
+                                
+                                <div class="skill-card" data-skill="Thymeleaf">
+                                    <div class="skill-icon">
+                                        <img src="images/11.png" alt="Thymeleaf" style="width: 60px; height: 60px; object-fit: contain;">
+                                    </div>
+                                    <h4>Thymeleaf</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="kinh-nghiem" class="content-section" data-aos="fade-up">
+                        <h2 class="section-title">Kinh nghiệm</h2>
+                        <div class="section-content">
+                            <div class="timeline">
+                                <div class="timeline-item" data-aos="fade-right">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-date">
+                                        <span>2021 - Hiện tại</span>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>Senior Frontend Developer</h4>
+                                        <h5>Công ty ABC Technology</h5>
+                                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero corporis deleniti esse ad dignissimos modi asperiores, commodi fuga voluptate odit odio unde amet sed eum facere. Tempora excepturi nihil adipisci.</p>
+                                        <div class="timeline-tags">
+                                            <span>React</span>
+                                            <span>Redux</span>
+                                            <span>TypeScript</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-date">
+                                        <span>2019 - 2021</span>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>Frontend Developer</h4>
+                                        <h5>Công ty XYZ Solutions</h5>
+                                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta laboriosam labore tempora atque ducimus itaque nemo non rem cupiditate dolores enim in aperiam totam, ab alias vero fugiat quae quos!</p>
+                                        <div class="timeline-tags">
+                                            <span>JavaScript</span>
+                                            <span>Bootstrap</span>
+                                            <span>jQuery</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-date">
+                                        <span>2018 - 2019</span>
+                                    </div>
+                                    <div class="timeline-content">
+                                        <h4>Web Developer Intern</h4>
+                                        <h5>Công ty DEF Studio</h5>
+                                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde voluptatibus tempora voluptas dicta recusandae, alias similique. Qui vitae culpa dolores ipsa pariatur amet harum minima aliquid porro recusandae. Id, et?</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="du-an" class="content-section" data-aos="fade-up">
+                        <h2 class="section-title">Dự Án</h2>
+                        <div class="section-content">
+                            <div class="row">
+                                <div class="col-md-6 mb-4" data-aos="zoom-in">
+                                    <div class="project-card">
+                                        <div class="project-img">
+                                            <img src="./images/Project (1).png" width ="200px" alt="Project 1">
+                                            <div class="project-overlay">
+                                                <div class="project-actions">
+                                                    <!-- <a href="#" class="project-link"><i class="fas fa-link"></i></a> -->
+                                                    <a href="https://github.com/DrGifter" class="project-github"><i class="fab fa-github"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>Love Tree 💓🌳</h4>
+                                            <p>Cây trái tim và lời chúc</p>
+                                            <div class="project-tech">
+                                                <span>Html</span>
+                                                <span>Css</span>
+                                                <span>javascript</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="100">
+                                    <div class="project-card">
+                                        <div class="project-img">
+                                            <img src="./images/Project (2).png" width ="200px" alt="Project 2">
+                                            <div class="project-overlay">
+                                                <div class="project-actions">
+                                                    <!-- <a href="#" class="project-link"><i class="fas fa-link"></i></a> -->
+                                                    <a href="https://github.com/DrGifter" class="project-github"><i class="fab fa-github"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>Surprise Gift 🎁</h4>
+                                            <p>Website món quà bất ngờ</p>
+                                            <div class="project-tech">
+                                                <span>Html</span>
+                                                <span>Css</span>
+                                                <span>javascript</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+                                    <div class="project-card">
+                                        <div class="project-img">
+                                            <img src="./images/Project (3).png" width ="200px" alt="Project 3">
+                                            <div class="project-overlay">
+                                                <div class="project-actions">
+                                                    <!-- <a href="#" class="project-link"><i class="fas fa-link"></i></a> -->
+                                                    <a href="https://github.com/DrGifter" class="project-github"><i class="fab fa-github"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>IT Love ❤️👨‍💻</h4>
+                                            <p>Bày tỏ tình cảm theo phong cách IT</p>
+                                            <div class="project-tech">
+                                                <span>Html</span>
+                                                <span>Css</span>
+                                                <span>javascript</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="300">
+                                    <div class="project-card">
+                                        <div class="project-img">
+                                            <img src="./images/Project (4).png" width ="200px" alt="Project 4">
+                                            <div class="project-overlay">
+                                                <div class="project-actions">
+                                                    <!-- <a href="#" class="project-link"><i class="fas fa-link"></i></a> -->
+                                                    <a href="https://github.com/DrGifter" class="project-github"><i class="fab fa-github"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="project-info">
+                                            <h4>Happy Birthday 🎂</h4>
+                                            <p>Chúc mừng sinh nhật </p>
+                                            <div class="project-tech">
+                                                <span>Html</span>
+                                                <span>Css</span>
+                                                <span>javascript</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section id="lien-he" class="content-section" data-aos="fade-up">
+                        <h2 class="section-title">Liên Hệ</h2>
+                        <div class="section-content">
+                            <div class="row">
+                                <div class="col-md-6" data-aos="fade-right">
+                                    <div class="contact-info-card">
+                                        <h4 class="mb-4">Thông tin liên hệ</h4>
+                                        <div class="contact-info-item">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                            <div>
+                                                <h5>Địa chỉ</h5>
+                                                <p>Nha Trang</p>
+                                            </div>
+                                        </div>
+                                        <div class="contact-info-item">
+                                            <i class="fas fa-envelope"></i>
+                                            <div>
+                                                <h5>Email</h5>
+                                                <p>abc@gmail.com</p>
+                                            </div>
+                                        </div>
+                                        <div class="contact-info-item">
+                                            <i class="fas fa-phone"></i>
+                                            <div>
+                                                <h5>Điện thoại</h5>
+                                                <p>053XXXXXXX</p>
+                                            </div>
+                                        </div>
+                                        <div class="contact-social">
+                                            <a href="#" class="contact-social-icon"><i class="fab fa-facebook-f"></i></a>
+                                            <a href="#" class="contact-social-icon"><i class="fab fa-twitter"></i></a>
+                                            <a href="#" class="contact-social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                            <a href="https://github.com/DrGifter" class="contact-social-icon"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6" data-aos="fade-left">
+                                    <form class="contact-form">
+                                        <h4 class="mb-4">Gửi tin nhắn</h4>
+                                        <div class="mb-3">
+                                            <input type="text" class="form-control" placeholder="Họ và tên">
+                                        </div>
+                                        <div class="mb-3">
+                                            <input type="email" class="form-control" placeholder="Email">
+                                        </div>
+                                        <div class="mb-3">
+                                            <input type="text" class="form-control" placeholder="Tiêu đề">
+                                        </div>
+                                        <div class="mb-3">
+                                            <textarea class="form-control" rows="5" placeholder="Nội dung"></textarea>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary w-100">
+                                            <i class="fas fa-paper-plane me-2"></i>Gửi tin nhắn
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                
+                <!-- Footer -->
+                <footer class="footer">
+                    <div class="container">
+                        <div class="text-center">
+                            <p>&copy; Dr Gifter</p>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
